@@ -17,7 +17,7 @@ Interested in the security side of things more than the feature side.
 - Working toward CompTIA Security+, eJPT, AWS Security Specialty, and OSCP
 - Core team member, GDG on Campus MSU — gave a DevFest Harare talk on cloud security
 
-## Projects (Velora Software)
+## Projects 
 
 **Izandla** — crowdfunding platform. JWT auth, bcrypt, audit trails, POPIA compliance, soft deletes for financial records. Spring Boot / PostgreSQL / React Native.
 
