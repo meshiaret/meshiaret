@@ -1,0 +1,19 @@
+{
+  "sessions?session_name=Race&year=2026": [
+    { "session_key": 9001, "meeting_key": 1301, "location": "Lusail", "date_start": "2026-11-29T16:00:00+00:00", "date_end": "2026-11-29T18:00:00+00:00" },
+    { "session_key": 9002, "meeting_key": 1302, "location": "Yas Marina", "date_start": "2026-12-06T13:00:00+00:00", "date_end": "2026-12-06T15:00:00+00:00" },
+    { "session_key": 8999, "meeting_key": 1300, "location": "Las Vegas", "date_start": "2026-11-22T06:00:00+00:00", "date_end": "2026-11-22T08:00:00+00:00" }
+  ],
+  "session_result?session_key=9001": [
+    { "position": 2, "driver_number": 1, "gap_to_leader": 12.345 },
+    { "position": 1, "driver_number": 4, "gap_to_leader": 0 },
+    { "position": 3, "driver_number": 16, "gap_to_leader": "+1 LAP" },
+    { "position": 4, "driver_number": 81, "gap_to_leader": 20.1 }
+  ],
+  "drivers?session_key=9001": [
+    { "driver_number": 4, "full_name": "Lando Norris", "team_name": "McLaren" },
+    { "driver_number": 1, "full_name": "Max Verstappen", "team_name": "Red Bull Racing" },
+    { "driver_number": 16, "full_name": "Charles Leclerc", "team_name": "Ferrari" }
+  ],
+  "meetings?meeting_key=1301": [{ "meeting_name": "Qatar Grand Prix" }]
+}

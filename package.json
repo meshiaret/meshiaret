@@ -1,0 +1,12 @@
+{
+  "name": "meshiaret",
+  "private": true,
+  "type": "module",
+  "description": "Profile README that updates itself. No dependencies, on purpose.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test",
+    "header": "node scripts/header.mjs",
+    "update": "node scripts/update-readme.mjs"
+  }
+}

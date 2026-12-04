@@ -1,0 +1,24 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "title": { "$t": "Shipping Attaché to the Play Store" },
+        "published": { "$t": "2026-11-28T10:00:00.000+02:00" },
+        "link": [
+          { "rel": "replies", "href": "https://boituxz.blogspot.com/feeds/1/comments/default" },
+          { "rel": "alternate", "href": "https://boituxz.blogspot.com/2026/11/shipping-attache.html" }
+        ]
+      },
+      {
+        "title": { "$t": "What [GDG] taught me about teaching" },
+        "published": { "$t": "2026-10-02T09:00:00.000+02:00" },
+        "link": [{ "rel": "alternate", "href": "https://boituxz.blogspot.com/2026/10/gdg.html" }]
+      },
+      {
+        "title": { "$t": "Sneaky" },
+        "published": { "$t": "2026-09-01T09:00:00.000+02:00" },
+        "link": [{ "rel": "alternate", "href": "javascript:alert(1)" }]
+      }
+    ]
+  }
+}
