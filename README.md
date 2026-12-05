@@ -25,7 +25,9 @@ Play against the internet. Click a column number. GitHub opens an issue with the
 ## Lately on the blog
 
 <!-- BLOG:START -->
-_Waiting for the first run._
+- [ The pursuit of knowledge](https://ponderings.meshiaret.com/2026/07/the-pursuit-of-knowledge.html) <sub>2026-07-15</sub>
+- [How I went Local](https://ponderings.meshiaret.com/2026/04/how-i-went-local.html) <sub>2026-04-11</sub>
+- [JavaScript Obfuscation ](https://ponderings.meshiaret.com/2026/02/javascript-obfuscation.html) <sub>2026-02-22</sub>
 <!-- BLOG:END -->
 
 ## Last Grand Prix
