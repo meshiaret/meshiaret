@@ -48,7 +48,7 @@
         "."
       ],
       [
-        ".",
+        "R",
         ".",
         ".",
         ".",
@@ -57,9 +57,15 @@
         "."
       ]
     ],
-    "turn": "R",
-    "moves": [],
-    "lastMover": null
+    "turn": "Y",
+    "moves": [
+      {
+        "user": "meshiaret",
+        "col": 1,
+        "colour": "R"
+      }
+    ],
+    "lastMover": "meshiaret"
   },
   "last": null,
   "wins": {}

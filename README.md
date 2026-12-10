@@ -8,7 +8,7 @@ This README updates itself. It also has a game in it. Scroll down.
 Play against the internet. Click a column number. GitHub opens an issue with the move already filled in. Submit it, and a bot drops your piece in about 30 seconds.
 
 <!-- C4:START -->
-**Game #1** · 🔴 Red to move · click a number to drop a piece
+**Game #1** · 🟡 Yellow to move · click a number to drop a piece
 
 | [**1**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C1&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**2**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C2&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**3**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C3&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**4**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C4&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**5**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C5&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**6**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C6&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**7**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C7&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) |
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -17,7 +17,13 @@ Play against the internet. Click a column number. GitHub opens an issue with the
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+| 🔴 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+
+<details><summary>Last moves</summary>
+
+- 🔴 [@meshiaret](https://github.com/meshiaret) → column 1
+
+</details>
 <!-- C4:END -->
 
 <sub>How it works: an issue triggers a GitHub Action. The title is checked against one strict pattern, the move is played, and the board is committed back here. You cannot move twice in a row.</sub>
