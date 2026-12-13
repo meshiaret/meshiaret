@@ -47,7 +47,7 @@ Play against the internet. Click a column number. GitHub opens an issue with the
 | 🥈 | Oscar PIASTRI <sub>McLaren</sub> | +1.672s |
 | 🥉 | Kimi ANTONELLI <sub>Mercedes</sub> | +2.315s |
 
-<sub>Track limits are like code reviews. Everyone has opinions. Data: OpenF1.</sub>
+<sub>My CI pipeline finished in a similar time. Data: OpenF1.</sub>
 <!-- F1:END -->
 
 ## Contributions, eaten
