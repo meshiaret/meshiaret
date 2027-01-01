@@ -1,62 +1,30 @@
-<img src="assets/header.svg" alt="Terminal intro: Boitumelo Ngwenya, full stack developer in Bulawayo" width="100%">
+# Boitumelo Ngwenya
 
-I build web apps with Angular and NestJS, and I am slowly turning into a DevSecOps engineer.
-This README updates itself. It also has a game in it. Scroll down.
+I'm Boitu, a software developer and computer science student in Bulawayo, Zimbabwe. I build my own products under [Meshiaret](https://meshiaret.com), mostly in TypeScript, and I'm slowly turning into a DevSecOps engineer.
 
-## Connect Four
+[ngwenya.dev](https://ngwenya.dev) · [LinkedIn](https://www.linkedin.com/in/meshiaret) · [Email](mailto:boituu.xz@gmail.com)
 
-Play against the internet. Click a column number. GitHub opens an issue with the move already filled in. Submit it, and a bot drops your piece in about 30 seconds.
+## What I'm building
 
-<!-- C4:START -->
-**Game #1** · 🟡 Yellow to move · click a number to drop a piece
+**[Attaché](https://attachecv.com)** is a job hunting app for Zimbabwe and South Africa. It finds one good job a day that fits you and writes the email. You press send. It's on the web and on [Google Play](https://play.google.com/store/apps/details?id=com.attachecv.app), and I wrote about [how it's built](https://musings.meshiaret.com/post/system-behind-attach).
 
-| [**1**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C1&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**2**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C2&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**3**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C3&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**4**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C4&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**5**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C5&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**6**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C6&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) | [**7**](https://github.com/meshiaret/meshiaret/issues/new?title=c4%7Cdrop%7C7&body=Press%20**Submit%20new%20issue**.%20A%20bot%20plays%20your%20move%20and%20closes%20this%20issue%20in%20about%2030%20seconds.) |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
-| 🔴 | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ | ⚪ |
+**[Signal](https://signal.attachecv.com)** puts your code, your LeetCode solves and your hacking labs on one page that you can link from your CV.
 
-<details><summary>Last moves</summary>
+**[Miriam](https://miriam.meshiaret.com)** is a desktop app for coding agents. Every ticket gets its own agent, branch, running app and database. Early access, for macOS and Linux.
 
-- 🔴 [@meshiaret](https://github.com/meshiaret) → column 1
+**[AuClear](https://auclear.org)** looks for new mining damage along African rivers in free satellite images. Still in progress, and the waitlist is open.
 
-</details>
-<!-- C4:END -->
+## Code you can read
 
-<sub>How it works: an issue triggers a GitHub Action. The title is checked against one strict pattern, the move is played, and the board is committed back here. You cannot move twice in a row.</sub>
+Those four are closed source. These aren't:
 
-## Lately on the blog
+- **[meshiaret-labs](https://github.com/meshiaret/meshiaret-labs)**: when I learn something, I rebuild it as a small lab that you can try, and then break. The first one is a [SQL proxy](https://labs.ngwenya.dev/labs/sql-proxy) with rules that look safe until you test them.
+- **[selahDevotions](https://github.com/meshiaret/selahDevotions)**: a devotional journal. Shared entries are encrypted, and the key goes in the link and not in the database.
+- **[HiveFund](https://github.com/meshiaret/H-Frontend)**: savings circles (mukando) as an Angular web app. I led the build, we had 48 hours, and it came third at the Econet E-novate Expo.
 
-<!-- BLOG:START -->
-- [ The pursuit of knowledge](https://ponderings.meshiaret.com/2026/07/the-pursuit-of-knowledge.html) <sub>2026-07-15</sub>
-- [How I went Local](https://ponderings.meshiaret.com/2026/04/how-i-went-local.html) <sub>2026-04-11</sub>
-- [JavaScript Obfuscation ](https://ponderings.meshiaret.com/2026/02/javascript-obfuscation.html) <sub>2026-02-22</sub>
-<!-- BLOG:END -->
+## Writing
 
-## Last Grand Prix
+[Musings](https://musings.meshiaret.com) is for code and tech. [Ponderings](https://ponderings.meshiaret.com) is for the rest of my head. Two to start with:
 
-<!-- F1:START -->
-**Abu Dhabi Grand Prix** · 2026-12-06
-
-| | Driver | Gap |
-|:-:|---|--:|
-| 🥇 | Max VERSTAPPEN <sub>Red Bull Racing</sub> | winner |
-| 🥈 | Oscar PIASTRI <sub>McLaren</sub> | +1.672s |
-| 🥉 | Kimi ANTONELLI <sub>Mercedes</sub> | +2.315s |
-
-<sub>I also went in circles this weekend. Mine was a bug. Data: OpenF1.</sub>
-<!-- F1:END -->
-
-## Contributions, eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meshiaret/meshiaret/output/snake-dark.svg">
-  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/meshiaret/meshiaret/output/snake.svg">
-</picture>
-
-## Elsewhere
-
-[Portfolio](https://boitumelo.me) · [LinkedIn](https://linkedin.com/in/boituxz) · [Blog](https://boituxz.blogspot.com/) · [Email](mailto:boituu.xz@gmail.com)
+- [There are no jobs](https://musings.meshiaret.com/post/there-are-no-jobs): keeping a job app alive when most vacancies are filled before anyone posts them.
+- [Session Management - Who is Who](https://musings.meshiaret.com/post/session-management-who-is-who): cookies, tokens, and the localStorage mistake I also made.
