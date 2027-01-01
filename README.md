@@ -6,7 +6,7 @@ I'm Boitu, a software developer and computer science student in Bulawayo, Zimbab
 
 ## What I'm building
 
-**[Attaché](https://attachecv.com)** is a job hunting app for Zimbabwe and South Africa. It finds one good job a day that fits you and writes the email. You press send. It's on the web and on [Google Play](https://play.google.com/store/apps/details?id=com.attachecv.app), and I wrote about [how it's built](https://musings.meshiaret.com/post/system-behind-attach).
+**[Attaché](https://attachecv.com)** is a job hunting app for Zimbabwe and South Africa. It finds one good job a day that fits you and writes the email. You press send. It's on the web and on [Google Play](https://play.google.com/store/apps/details?id=com.attachecv.app), and I wrote about [how it's built](https://musings.ngwenya.dev/post/system-behind-attach).
 
 **[Signal](https://signal.attachecv.com)** puts your code, your LeetCode solves and your hacking labs on one page that you can link from your CV.
 
@@ -24,7 +24,7 @@ Those four are closed source. These aren't:
 
 ## Writing
 
-[Musings](https://musings.meshiaret.com) is for code and tech. [Ponderings](https://ponderings.meshiaret.com) is for the rest of my head. Two to start with:
+[Musings](https://musings.ngwenya.dev) is for code and tech. [Ponderings](https://ponderings.meshiaret.com) is for the rest of my head. Two to start with:
 
-- [There are no jobs](https://musings.meshiaret.com/post/there-are-no-jobs): keeping a job app alive when most vacancies are filled before anyone posts them.
-- [Session Management - Who is Who](https://musings.meshiaret.com/post/session-management-who-is-who): cookies, tokens, and the localStorage mistake I also made.
+- [There are no jobs](https://musings.ngwenya.dev/post/there-are-no-jobs): keeping a job app alive when most vacancies are filled before anyone posts them.
+- [Session Management - Who is Who](https://musings.ngwenya.dev/post/session-management-who-is-who): cookies, tokens, and the localStorage mistake I also made.
